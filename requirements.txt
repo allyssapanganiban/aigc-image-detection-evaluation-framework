@@ -1,0 +1,24 @@
+# Python 3.9+
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+seaborn
+pillow
+opencv-python
+tqdm
+pyyaml
+python-dotenv
+jupyter
+ipykernel
+umap-learn
+tsne-torch
+torch
+torchvision
+torchaudio
+statsmodels
+rich
+openai>=1.0.0
+google-genai>=1.0.0
+
